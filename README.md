@@ -5,8 +5,6 @@
 The **Bank System (OOP)** project is a **complete redesign and evolution** of the previous procedural bank system.  
 This version is fully engineered using **Object-Oriented Programming (OOP)** principles to achieve a **modular, maintainable, and extensible** software structure.
 
-It applies every OOP concept learned throughout the course **_“OOP as it should be (Application)”_** with **Dr. Abu Hadhoud**  
-👉 [www.programmingadvices.com](https://www.programmingadvices.com)
 
 The project was developed step by step — watching, understanding, and implementing each stage — transforming theory into real-world coding experience.  
 Each phase (or “Extension”) adds new functionality while demonstrating the power of abstraction, encapsulation, inheritance, and polymorphism in practice.
@@ -112,24 +110,4 @@ Here’s what we learned:
 
 ---
 
-## 🧾 Final Notes
-
-This repository represents a full educational journey — from procedural coding to professional OOP design.  
-Every line of code was written with understanding and purpose.
-
-🚀 The next step will be to build **another OOP project** to further reinforce these principles — pushing our design, abstraction, and coding skills to the next level.
-
----
-
-## 💻 GitHub Repository  
-🔗 [github.com/AhmedYaser-Mt/Project-12-Bank-System_OOP_](https://github.com/AhmedYaser-Mt/Project-12-Bank-System_OOP_)
-
----
-
-## 🏷️ Hashtags  
-
-#OOP #Encapsulation #Abstraction #Inheritance #Polymorphism #ProgrammingAdvices #LearningJourney #CPlusPlus #Programming #Debugging #SoftwareDevelopment #ProblemSolving #CodeOptimization #TechCareer #KeepLearning #Algorithms #LearningByDoing #AbuHadhoud #TechJourney #ProgrammingJourney #Cplusplus #LearnToCode #ObjectOrientedProgramming #Developers #CleanCode #SoftwareEngineering #CodingLife #TechSkills #CodeLearning #CppProjects #ProgrammingCommunity #BuildInPublic #DeveloperMindset #StudyWithMe #ComputerScience #BankSystem #PracticeMakesPerfect #ProgrammerLifestyle
-
-
-The system follows a **layered OOP architecture** that promotes separation of concerns:
 
